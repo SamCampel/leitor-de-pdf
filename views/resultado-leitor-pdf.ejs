@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Resultado da Busca</h1>
+
+        <div class="info">
+
+            <p>
+                Palavra pesquisada:
+                <strong>
+                    <%= palavra %>
+                </strong>
+            </p>
+
+            <p>
+                Total encontrado:
+                <strong>
+                    <%= total %>
+                </strong>
+            </p>
+
+        </div>
+
+        <h2>Páginas Encontradas</h2>
+
+        <% if (paginas.length> 0) { %>
+
+            <ul>
+
+                <% paginas.forEach(p=> { %>
+                    <li>
+                        Página <%= p.pagina %>
+                            —
+                            <%= p.ocorrencias %> ocorrência(s)
+                    </li>
+
+                <% }) %>
+
+            </ul>
+
+            <% } else { %>
+                <p>Nenhuma ocorrência encontrada.</p>
+                <% } %>
+
+                    <a href="/">
+                        ← Nova busca
+                    </a>
+    </div>
+
+</body>
+
+</html>

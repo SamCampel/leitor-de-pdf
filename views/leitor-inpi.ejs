@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Leitor de PDF</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Buscar Palavra no PDF</h1>
+
+        <form action="/upload" method="POST" enctype="multipart/form-data">
+
+            <input type="file" name="pdf" required>
+            <input type="text" name="palavra" placeholder="Digite a palavra" required>
+            <button type="submit">
+                Buscar
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
